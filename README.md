@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2E9EF7,100:0D1117&height=200&section=header&text=Ajay%20Shukla&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=PHP%20Full-Stack%20Developer%20%7C%20ERP%20%26%20Logistics%20Systems%20Specialist&descAlignY=58&descSize=16&descColor=8fb8ff&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:2E9EF7&height=160&text=Ajay%20Shukla&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=PHP%20Full-Stack%20Developer&descAlignY=68&descSize=18&descColor=ffffff" alt="header banner" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=750&lines=4%2B+Years+Building+Enterprise+Web+Apps;PHP+%7C+CodeIgniter+%7C+MySQL+%7C+REST+APIs;WMS+%7C+TMS+%7C+ERP+%7C+CRM+Systems;Sole+Developer+%E2%86%92+Full+SDLC+Ownership" alt="Typing SVG" />
@@ -90,4 +90,4 @@ Built enterprise logistics applications (AMS, WMS, BLG Employee Audit System) wi
 
 <p align="left"><i>English (Professional Proficiency) · Hindi (Native)</i></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2E9EF7,100:0D1117&height=120&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2E9EF7,100:0D1117&height=80" alt="footer banner" />
