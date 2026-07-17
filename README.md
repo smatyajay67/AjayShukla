@@ -78,7 +78,7 @@ Built enterprise logistics applications (AMS, WMS, BLG Employee Audit System) wi
 
 - 🔗 [skl-group.in](https://skl-group.in) — Sat Kabir Logistics corporate site
 - 🔗 [kbrtransways.com](https://kbrtransways.com) — Transport & freight logistics platform
-- 🔗 [sklbuildindia.in](https://sklbuildindia.in) — Construction & infrastructure services
+- 🔗 [atharvlogix.com](https://www.atharvlogix.com/) — Software Services
 - 🔗 [zenithwarehousing.com](https://zenithwarehousing.com) — Warehousing & supply chain operations
 
 ---
