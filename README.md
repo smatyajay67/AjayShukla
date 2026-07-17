@@ -1,8 +1,7 @@
-<h1 align="center">Hi 👋, I'm Ajay Shukla</h1>
-<h3 align="center">PHP Full-Stack Developer | ERP & Logistics Systems Specialist</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2E9EF7,100:0D1117&height=200&section=header&text=Ajay%20Shukla&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=PHP%20Full-Stack%20Developer%20%7C%20ERP%20%26%20Logistics%20Systems%20Specialist&descAlignY=58&descSize=16&descColor=8fb8ff&animation=fadeIn" alt="header" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=4%2B+Years+Building+Enterprise+Web+Apps;PHP+%7C+CodeIgniter+%7C+MySQL+%7C+REST+APIs;WMS+%7C+TMS+%7C+ERP+%7C+CRM+Systems;Sole+Developer+%E2%86%92+Full+SDLC+Ownership" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=750&lines=4%2B+Years+Building+Enterprise+Web+Apps;PHP+%7C+CodeIgniter+%7C+MySQL+%7C+REST+APIs;WMS+%7C+TMS+%7C+ERP+%7C+CRM+Systems;Sole+Developer+%E2%86%92+Full+SDLC+Ownership" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -27,26 +26,18 @@ Results-driven **PHP Full-Stack Developer** with 4+ years of experience architec
 
 ### 🛠️ Tech Stack
 
-**Backend**
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,jquery,git,cpanel&theme=dark" />
+</p>
 
 **APIs & Integrations**
 ![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![WhatsApp API](https://img.shields.io/badge/WhatsApp%20Business%20API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 ![Google Maps API](https://img.shields.io/badge/Google%20Maps%20API-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-**Infra & Tools**
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Methodologies**
 ![Agile](https://img.shields.io/badge/Agile%2FScrum-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
@@ -98,3 +89,5 @@ Built enterprise logistics applications (AMS, WMS, BLG Employee Audit System) wi
 </p>
 
 <p align="left"><i>English (Professional Proficiency) · Hindi (Native)</i></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2E9EF7,100:0D1117&height=120&section=footer" alt="footer" />
